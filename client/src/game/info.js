@@ -1,0 +1,37 @@
+export const GAME = {
+  slug: 'anaconda-high-command',
+  title: 'Anaconda: The Union High Command',
+  tagline: 'Twelve decisions. One plan that squeezes.',
+  blurb: 'Take charge of the Union war effort from 1861 to 1865. Find out why the plan the newspapers laughed at helped save the country.',
+  teks: '8.8A, 8.8C, 8.22A, 8.31B',
+  chapterWord: 'Year',
+  art: true,
+  endingImage: 'ending.webp',
+  alt: {
+    'title.webp': 'A Union war room at night with a strategy map and gas lamps.',
+    'c1.webp': 'Charleston Harbor at dawn, smoke over a brick sea fort.',
+    'c2.webp': 'Armored gunboats on a wide, misty river.',
+    'c3.webp': 'A long ridge under a July sky with tiny troop lines far away.',
+    'c4.webp': 'Twisted rails beside an empty track, far-off smoke.',
+    'ending.webp': 'A plain parlor with two hats, a small table, and a pen.',
+  },
+  meters: [
+    { key: 'grip', label: 'Grip', icon: '🐍' },
+    { key: 'armies', label: 'Armies', icon: '💪' },
+    { key: 'patience', label: 'Patience', icon: '🗳️' },
+  ],
+  verdicts: { right: 'Smart command.', partial: 'Partly right.', wrong: 'That would hurt the Union.' },
+  how: [
+    'Join with your class code and first name.',
+    'Play four years of the war, three decisions each.',
+    'Read the feedback to learn what happened.',
+    'Meters show how the war is going. Accuracy is your grade.',
+  ],
+  vocab: [
+    { term: 'blockade', def: 'Using ships to seal off an enemy’s ports.' },
+    { term: 'strategy', def: 'A big plan for winning.' },
+    { term: 'siege', def: 'Surrounding a city until it gives up.' },
+    { term: 'emancipation', def: 'Setting people free from slavery.' },
+    { term: 'volunteer', def: 'A person who signs up to serve.' },
+  ],
+};

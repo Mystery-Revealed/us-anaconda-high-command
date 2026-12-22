@@ -1,0 +1,18 @@
+{
+  "name": "us-anaconda-high-command",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anaconda: The Union High Command. Unit 7 U.S. History game (TEKS 8.8A, 8.8C, 8.22A, 8.31B).",
+  "comment": "No npm workspaces: this drive is exFAT, which cannot host the symlinks/junctions workspace linking requires. server/ and client/ install independently; `npm install` here cascades via postinstall.",
+  "scripts": {
+    "postinstall": "npm install --prefix server --no-fund --no-audit && npm install --prefix client --no-fund --no-audit",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "node server/src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
